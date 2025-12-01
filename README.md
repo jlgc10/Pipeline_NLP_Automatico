@@ -30,7 +30,7 @@ python analisis_automatico.py <nombre_csv> <columna_texto>
 ### Ejemplo
 
 ```bash
-python analisis_automatico.py "encuesta_clientes" "Comentarios"
+python analisis_automatico.py encuesta_clientes Comentarios
 ```
 
 Al finalizar, el script generará un archivo `Dashboard_Analizador_<nombre_csv>.html` en la misma carpeta.
